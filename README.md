@@ -23,9 +23,6 @@ Le projet s'appuie sur le cas d'étude fictif **TechCorp — Fuite de données P
 ### Pôle Mobile & NLP (IA)
 ![Pôle Mobile et NLP](screenshots/mobile_nlp.png)
 
-### Rapport Final consolidé
-![Rapport Final C.I.A.F.](screenshots/rapport_final.png)
-
 ---
 
 ## Architecture fonctionnelle
