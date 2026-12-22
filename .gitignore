@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.codex
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+*.log
+*.vhd
+*.e01
+*.img
+*.pcap
+*.db
+*.ogg
